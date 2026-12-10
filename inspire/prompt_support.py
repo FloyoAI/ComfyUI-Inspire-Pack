@@ -1018,8 +1018,6 @@ class RemoveControlNetFromRegionalPrompts:
 
 NODE_CLASS_MAPPINGS = {
     "LoadPromptsFromDir //Inspire": LoadPromptsFromDir,
-    "LoadPromptsFromFile //Inspire": LoadPromptsFromFile,
-    "LoadSinglePromptFromFile //Inspire": LoadSinglePromptFromFile,
     "UnzipPrompt //Inspire": UnzipPrompt,
     "ZipPrompt //Inspire": ZipPrompt,
     "PromptExtractor //Inspire": PromptExtractor,
@@ -1041,8 +1039,6 @@ NODE_CLASS_MAPPINGS = {
 
 NODE_DISPLAY_NAME_MAPPINGS = {
     "LoadPromptsFromDir //Inspire": "Load Prompts From Dir (Inspire)",
-    "LoadPromptsFromFile //Inspire": "Load Prompts From File (Inspire)",
-    "LoadSinglePromptFromFile //Inspire": "Load Single Prompt From File (Inspire)",
     "UnzipPrompt //Inspire": "Unzip Prompt (Inspire)",
     "ZipPrompt //Inspire": "Zip Prompt (Inspire)",
     "PromptExtractor //Inspire": "Prompt Extractor (Inspire)",
